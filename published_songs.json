@@ -1746,5 +1746,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "066 - Leave the Door Open.mp3",
+        "metadata": {
+            "title": "Neon Beats Factory (NBF) Slap House Festival Drop \u2014 Leave The Door Open",
+            "description": "Turn the night up with \u201cLeave The Door Open\u201d by Neon Beats Factory (NBF) \u2014 a high-energy EDM ride built for packed dancefloors, festival lights, and unstoppable momentum. Get ready for feel-good pressure, crisp groove, and that moment when the whole crowd moves as one.\n\nExpect punchy drums, razor-sharp synth hooks, and bass that hits clean and loud. This release comes with a dynamic 60 FPS visualizer designed to sync with every drop and detail \u2014 so you don\u2019t just hear it\u2026 you feel it.\n\nTrack Chapters:\n00:00 Intro\n00:18 Hook\n00:45 Build\n01:10 Festival Drop\n01:40 Breakdown\n02:05 Final Drop\n\nSpecs: 1080p 60fps \u2022 320kbps. \n#EDM #NeonBeatsFactory #DanceMusic #ClubHits",
+            "song_index": 64,
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    10,
+                    51,
+                    255
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "rjfQEVnzj_c",
+                "url": "https://youtube.com/watch?v=rjfQEVnzj_c",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
