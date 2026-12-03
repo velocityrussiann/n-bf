@@ -1794,5 +1794,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "068 - When We Were Fire.mp3",
+        "metadata": {
+            "title": "Neon Beats Factory (NBF) \u2014 Festival Drop: \u201cWhen We Were Fire\u201d (Bass Boosted)",
+            "description": "Turn up the night with \u201cWhen We Were Fire\u201d by Neon Beats Factory (NBF) \u2014 a high-energy EDM anthem built for goosebumps, big rooms, and instant sing-alongs. From the first kick to the final drop, this track is pure adrenaline with festival-level momentum.\n\nDive into the sound design: punchy drums, shimmering synths, and a razor-sharp bassline that hits like a flashback. Watch the official 60 FPS visualizer for crisp neon visuals synced to every beat, switch, and build-up \u2014 made for replaying in full volume.\n\nTrack Chapters: 0:00 Intro \u2022 0:28 Drop 1 \u2022 1:26 Break \u2022 1:52 Main Drop \u2022 2:40 Outro. Watch in 1080p at 60fps (320kbps). #EDM #NeonBeatsFactory #DanceMusic #ClubHits",
+            "song_index": 66,
+            "visualizer_color": {
+                "label": "neon_purple",
+                "bgr": [
+                    255,
+                    30,
+                    160
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "dDxM10A4p_A",
+                "url": "https://youtube.com/watch?v=dDxM10A4p_A",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
