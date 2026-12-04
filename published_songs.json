@@ -1818,5 +1818,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "069 - Somewhere We Can Breathe.mp3",
+        "metadata": {
+            "title": "Neon Beats Factory (NBF) Bass Boosted Festival Drop: Somewhere We Can Breathe",
+            "description": "Turn your speakers up\u2014\u201cSomewhere We Can Breathe\u201d by Neon Beats Factory (NBF) is a euphoric EDM surge built for daylight-to-night energy and instant festival momentum. Feel the lift, ride the groove, and let the drop hit like a neon sunrise.\n\nThis track is packed with crisp sound design, tight punchy drums, and immersive melodic hooks that bloom with every beat. Watch the 60 FPS visualizer in full glow\u2014smooth, sharp, and synced to the rhythm for maximum club visuals on every play.\n\nChapters: 0:00 Intro \u2022 1:02 Build \u2022 2:00 Festival Drop \u2022 3:08 Breakdown \u2022 4:05 Final Drop \u2022 5:00 Outro. Upload specs: 1080p 60fps, 320kbps. #EDM #NeonBeatsFactory #DanceMusic #ClubHits",
+            "song_index": 67,
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    255,
+                    132,
+                    10
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "Px3Wkt3Iikc",
+                "url": "https://youtube.com/watch?v=Px3Wkt3Iikc",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
