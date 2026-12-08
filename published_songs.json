@@ -1914,5 +1914,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "073 - The Last Train Home.mp3",
+        "metadata": {
+            "title": "Neon Beats Factory (NBF) \u2014 Festival Drop: \u201cThe Last Train Home\u201d Bass Boosted",
+            "description": "All aboard the night: \u201cThe Last Train Home\u201d by Neon Beats Factory (NBF) is a high-energy EDM ride built for peak-time crowds, late-night drives, and festival lights. Get ready for a euphoric lift, a hard-hitting groove, and that instant \u201cone more drop\u201d feeling.\n\nFrom punchy kicks to razor-bright synth hooks, this track is engineered to hit clean and loud. Turn up the volume and watch the 60 FPS visualizer sync to every bass note, riser, and clap\u2014pure neon motion from start to finish.\n\nChapters: 00:00 Intro \u2022 00:24 Drop 1 \u2022 01:06 Vocal/Hook \u2022 01:44 Drop 2 \u2022 02:26 Final Breakdown \u2022 02:58 Outro. Upload specs: 1080p 60fps, 320kbps. #EDM #NeonBeatsFactory #DanceMusic #ClubHits",
+            "song_index": 71,
+            "visualizer_color": {
+                "label": "toxic_lime",
+                "bgr": [
+                    30,
+                    255,
+                    60
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "zexpQBEAsqI",
+                "url": "https://youtube.com/watch?v=zexpQBEAsqI",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
