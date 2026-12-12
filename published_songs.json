@@ -1986,5 +1986,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "076 - We Were Young Enough.mp3",
+        "metadata": {
+            "title": "We Were Young Enough \u2014 Neon Beats Factory (NBF) Bass Boosted Festival Drop",
+            "description": "Turn it up: \u201cWe Were Young Enough\u201d by Neon Beats Factory (NBF) hits like a midnight festival memory\u2014bright synth hooks, driving rhythms, and pure sing-along momentum. This one\u2019s built for the dancefloor, the car ride, and the moment the beat drops and everybody feels it.\n\nFrom crisp top-end sparkle to tight, punchy low-end, the sound design delivers maximum energy with every turn. Watch the full 60 FPS visualizer and feel the track\u2019s rhythm visuals snap in sync\u2014clean, smooth, and made for replays.\n\n\u23f1\ufe0f Track Chapters: 0:00 Intro \u2022 0:32 Drop 1 \u2022 1:06 Break \u2022 1:34 Drop 2 \u2022 2:10 Outro\nVideo Specs: 1080p \u2022 60fps \u2022 320kbps audio. #EDM #NeonBeatsFactory #DanceMusic #ClubHits #FestivalDrop",
+            "song_index": 74,
+            "visualizer_color": {
+                "label": "hot_pink",
+                "bgr": [
+                    180,
+                    20,
+                    255
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "r4ihjCsbH8M",
+                "url": "https://youtube.com/watch?v=r4ihjCsbH8M",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
