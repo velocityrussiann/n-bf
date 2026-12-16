@@ -2106,5 +2106,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "081 - The Way You Looked at Me.mp3",
+        "metadata": {
+            "title": "Neon Beats Factory (NBF) \u2014 Slap House Festival Drop: The Way You Looked At Me",
+            "description": "Turn up the night with \u201cThe Way You Looked At Me\u201d by Neon Beats Factory (NBF)\u2014a neon-charged, feel-good EDM banger built for festival energy, big smiles, and nonstop dancefloor momentum. Press play and let that hook hit like a spotlight on your favorite moment.\n\nFrom crisp percussion to glossy synth hooks, this track is engineered for maximum impact\u2014clean, punchy, and ready to rattle your speakers. Watch it all come alive with a slick 60 FPS visualizer that matches every drop, bounce, and bassline in real time.\n\n\u23f1\ufe0f Track Chapters: 00:00 Intro \u2022 00:27 Drop 1 \u2022 01:05 Break \u2022 01:34 Drop 2 \u2022 02:12 Outro. Video Specs: 1080p 60fps, 320kbps audio. #EDM #NeonBeatsFactory #DanceMusic #ClubHits",
+            "song_index": 79,
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    255,
+                    51,
+                    10
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "immeSxq0Dto",
+                "url": "https://youtube.com/watch?v=immeSxq0Dto",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
