@@ -2082,5 +2082,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "080 - A Little More Alive.mp3",
+        "metadata": {
+            "title": "Neon Beats Factory (NBF) \u2014 \u201cA Little More Alive\u201d Bass Boosted Club Hits",
+            "description": "Turn up the energy with \u201cA Little More Alive\u201d from Neon Beats Factory (NBF)\u2014a high-voltage EDM anthem built for late-night drives, festival crowds, and that instant \u201cone more song\u201d feeling. Get ready for euphoric momentum, punchy grooves, and a drop that hits like neon lightning.\n\nFrom razor-sharp percussion to shimmering synth leads, every beat is engineered to feel alive. Watch the full 60 FPS visualizer synced to the track for crisp motion, vibrant colors, and bass-reactive vibes that scream warehouse energy.\n\nChapters: 00:00 Intro \u2022 00:18 Build \u2022 00:45 Drop 1 \u2022 01:20 Break \u2022 01:52 Drop 2 \u2022 02:28 Final Lift \u2022 03:05 Outro. Watch in 1080p 60fps and download/stream quality at 320kbps. #EDM #NeonBeatsFactory #DanceMusic #ClubHits",
+            "song_index": 78,
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    10,
+                    132,
+                    255
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "vPgTu9fznCo",
+                "url": "https://youtube.com/watch?v=vPgTu9fznCo",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
