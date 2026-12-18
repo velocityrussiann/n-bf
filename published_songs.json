@@ -2154,5 +2154,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "083 - Somewhere Between Goodbye and Forever.mp3",
+        "metadata": {
+            "title": "Neon Beats Factory (NBF) Bass Boosted \u201cSomewhere Between Goodbye And Forever\u201d",
+            "description": "Ready to feel the spark between heartbreak and hope? \ud83c\udfa7 \u201cSomewhere Between Goodbye And Forever\u201d by Neon Beats Factory (NBF) is a high-energy EDM ride built for late-night drives, festival lights, and club floors that won\u2019t quit.\n\nDive into crisp sound design, punchy lows, and emotional hooks that hit like a neon flash. Turn on the 60 FPS visualizer for smoother drops, tighter energy, and a fully immersive vibe\u2014every beat lands clean and loud.\n\nTrack Chapters: 00:00 Intro \u2022 00:18 Drop 1 \u2022 01:02 Verse Build \u2022 01:36 Drop 2 \u2022 02:20 Final Hook \u2022 03:05 Outro. Video Specs: 1080p 60fps, 320kbps. #EDM #NeonBeatsFactory #DanceMusic #ClubHits",
+            "song_index": 81,
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    255,
+                    132,
+                    10
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "YBybqDX50EI",
+                "url": "https://youtube.com/watch?v=YBybqDX50EI",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
