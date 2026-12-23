@@ -2274,5 +2274,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "088 - Where the Morning Finds Us.mp3",
+        "metadata": {
+            "title": "Neon Beats Factory (NBF) \u2014 Slap House Festival Drop: Where The Morning Finds Us",
+            "description": "\u201cWhere The Morning Finds Us\u201d by Neon Beats Factory (NBF) is a sunrise-chasing banger built for late-night energy turning into early-morning bliss. Expect crisp grooves, bright melodies, and a drop that hits like pure adrenaline\u2014made for headphones, speakers, and packed dance floors.\n\nDesigned with detail-forward sound design and club-ready punch, this release comes alive through a 60 FPS visualizer experience that matches every kick, sparkle, and synth movement. Watch the rhythm flash in sync and feel the bass in every frame.\n\nChapters: 0:00 Intro \u2022 0:22 Groove Build \u2022 1:00 Festival Drop \u2022 1:35 Breakdown Glow \u2022 2:08 Final Drop. Specs: 1080p 60fps, 320kbps. #EDM #NeonBeatsFactory #DanceMusic #ClubHits",
+            "song_index": 86,
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    255,
+                    132,
+                    10
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "zbVdKlJJUyw",
+                "url": "https://youtube.com/watch?v=zbVdKlJJUyw",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
