@@ -2322,5 +2322,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "090 - Before We Became Strangers.mp3",
+        "metadata": {
+            "title": "Neon Beats Factory (NBF) \u2014 Festival Drop \u201cBefore We Became Strangers\u201d (Bass Boosted)",
+            "description": "Turn up the night with \u201cBefore We Became Strangers\u201d by Neon Beats Factory (NBF) \u2014 a bold, emotional EDM ride built for peak-time energy. From the first pulse to the final drop, this track hits like a late-night neon heartbeat: bright hooks, heavy drive, and festival-level momentum.\n\nSound design lovers, you\u2019re in for it: razor-clean leads, punchy sub-bass, and crisp percussion that snap into place on every beat. Lock in with the 60 FPS visualizer experience\u2014watch the spectrum and light geometry react in real time as the energy climbs.\n\nTrack Chapters: 00:00 Intro \u2022 00:27 Build \u2022 01:00 First Drop \u2022 01:35 Break \u2022 02:05 Final Drop \u2022 02:45 Outro. Watch in 1080p 60fps for best impact; audio stream quality at 320kbps. #EDM #NeonBeatsFactory #DanceMusic #ClubHits #BassBoosted #ElectronicMusic",
+            "song_index": 88,
+            "visualizer_color": {
+                "label": "neon_purple",
+                "bgr": [
+                    255,
+                    30,
+                    160
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "2iPvPQtVRxI",
+                "url": "https://youtube.com/watch?v=2iPvPQtVRxI",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
