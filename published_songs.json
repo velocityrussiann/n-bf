@@ -2394,5 +2394,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "093 - We Don't Have to Know.mp3",
+        "metadata": {
+            "title": "Neon Beats Factory (NBF) \u2014 \u201cWe Don\u2019t Have To Know\u201d Bass Boosted Club Hits",
+            "description": "Turn it up\u2014\u201cWe Don\u2019t Have To Know\u201d by Neon Beats Factory (NBF) is pure late-night energy built for dance floors, car speakers, and festival main stages. Heavy grooves, big hooks, and a fearless vibe that hits every drop like a lightning strike.\n\nFrom crisp punchy drums to shimmering synths and weighty sub bass, this track is engineered for maximum impact. Watch the full 60 FPS visualizer as the colors and rhythm lock in perfectly with every beat\u2014made for replay.\n\nTrack Chapters: 0:00 Intro \u2022 0:28 Drop 1 \u2022 1:02 Vocal Hook \u2022 1:35 Drop 2 \u2022 2:10 Break \u2022 2:45 Final Drop. Specs: 1080p 60fps, 320kbps. #EDM #NeonBeatsFactory #DanceMusic #ClubHits #WeDontHaveToKnow",
+            "song_index": 91,
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    255,
+                    132,
+                    10
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "K9x7JO39Oqk",
+                "url": "https://youtube.com/watch?v=K9x7JO39Oqk",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
