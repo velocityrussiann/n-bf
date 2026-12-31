@@ -2466,5 +2466,29 @@
             "facebook_uploaded": false,
             "facebook_result": null
         }
+    },
+    {
+        "song_name": "096 - Midnight on the Balcony.mp3",
+        "metadata": {
+            "title": "Neon Beats Factory (NBF) \u2014 Midnight On The Balcony (Bass Boosted Club Hits)",
+            "description": "Step into the night with \u201cMidnight On The Balcony\u201d by Neon Beats Factory (NBF)\u2014a glowing, late-night banger built for dance floors and neon streets. Expect punchy energy, hypnotic grooves, and a festival-ready drop that hits like a spotlight in the dark.\n\nFrom razor-sharp percussion to shimmering synths and deep, satisfying bass, this release is pure sound design candy. Watch it come alive with our 60 FPS visualizer\u2014every beat synced, every glow timed, and every drop begging for replay.\n\nTrack Chapters: 00:00 Intro \u2022 00:22 Groove Build \u2022 00:48 Drop 1 \u2022 01:18 Remix Turn \u2022 01:52 Final Drop \u2022 02:25 Outro. Enjoy in 1080p 60fps, 320kbps. #EDM #NeonBeatsFactory #DanceMusic #ClubHits",
+            "song_index": 94,
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    10,
+                    51,
+                    255
+                ]
+            },
+            "youtube_uploaded": true,
+            "youtube_result": {
+                "id": "hAJibIK27FU",
+                "url": "https://youtube.com/watch?v=hAJibIK27FU",
+                "playlist_id": "PLKVWXLZqqtvM"
+            },
+            "facebook_uploaded": false,
+            "facebook_result": null
+        }
     }
 ]
